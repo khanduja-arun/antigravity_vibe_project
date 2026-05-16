@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/navbar.tsx","./src/games/hanjie/hanjie.tsx","./src/games/hanjie/hanjielogic.ts","./src/games/sudoku/sudoku.tsx","./src/games/sudoku/sudokulogic.ts","./src/pages/dashboard.tsx"],"version":"5.9.3"}
